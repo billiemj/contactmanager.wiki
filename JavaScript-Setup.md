@@ -13,5 +13,6 @@ When installing check
 To change configurations such as Auto Save, Font Size, terminal and more go to File > Preferences > Setting or `Ctrl` + `,`.
 
 ## Extensions
-To view the extensions click on the extension icon on the left-hand side or use the shortcut `Ctrl` + `Shift` + `X`.
+To view the extensions click on the extension icon on the left-hand side or use the shortcut `Ctrl` + `Shift` + `X`. 
+I recommend using the extension called Live Server. To 
 
