@@ -10,4 +10,5 @@ When installing check
 ![VS Code](https://user-images.githubusercontent.com/11257976/55839978-6df58000-5aef-11e9-8634-427d69d1786f.png)
 
 # Configure VS Code
+To change configurations such as Auto Save, Font Size, terminal and more go to File > Preferences > Setting or `Ctrl` + `,`.
 
