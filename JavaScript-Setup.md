@@ -1,6 +1,7 @@
 # JavaScript Setup
+This article covers setting up an enviroment to test basic JavaScript. It does not cover setting up an enviroment for  JavaScript ES6. For an overview of JavaScript ES6 see [JavaScript ES6 — write less, do more].(https://medium.freecodecamp.org/write-less-do-more-with-javascript-es6-5fd4a8e50ee2)
 
-Download and Install [Visual Studio Code](https://code.visualstudio.com/)
+## Download and Install [Visual Studio Code](https://code.visualstudio.com/)
 
 When installing check
 * Add "Open with Code" action to Windows Explorer file context menu
@@ -8,4 +9,6 @@ When installing check
 * Add to PATH (available after restart)
 
 ![VS Code](https://user-images.githubusercontent.com/11257976/55839978-6df58000-5aef-11e9-8634-427d69d1786f.png)
+
+## Configure VS Code
 
