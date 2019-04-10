@@ -16,4 +16,4 @@ To change configurations such as Auto Save, Font Size, terminal and more go to F
 To view the extensions click on the extension icon on the left-hand side or use the shortcut `Ctrl` + `Shift` + `X`. 
 
 Recommend extensions
-* Live Server
+* Live Server - this extension allows us to open up a regular HTML file on our [localhost](https://www.geeksforgeeks.org/computer-network-what-is-local-host/)
