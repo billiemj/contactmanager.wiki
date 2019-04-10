@@ -1,4 +1,3 @@
-# JavaScript Setup
 This article covers setting up an environment to test basic JavaScript. It does not cover setting up an environment for  JavaScript ES6. For an overview of JavaScript ES6 see [JavaScript ES6 — write less, do more](https://medium.freecodecamp.org/write-less-do-more-with-javascript-es6-5fd4a8e50ee2).
 
 ## Download and Install [Visual Studio Code](https://code.visualstudio.com/)
