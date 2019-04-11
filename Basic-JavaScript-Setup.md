@@ -1,4 +1,4 @@
-This article covers setting up an environment to test basic JavaScript. It does not cover setting up an environment for  JavaScript ES6. For an overview of JavaScript ES6 see [JavaScript ES6 — write less, do more](https://medium.freecodecamp.org/write-less-do-more-with-javascript-es6-5fd4a8e50ee2).
+This article covers setting up an environment to test basic JavaScript. It does not cover setting up an environment for  JavaScript ES6. For an overview of JavaScript ES6 see [JavaScript ES6 — write less, do more](https://medium.freecodecamp.org/write-less-do-more-with-javascript-es6-5fd4a8e50ee2). Please note there are multiple ways to set up your environment, this is just my preferred method. 
 
 # Download and Install [Visual Studio Code](https://code.visualstudio.com/)
 
@@ -28,7 +28,7 @@ To install the extensions:
 * Create a folder and name it whatever you like. 
 * Right-click on the file and select "Open with Code"
 * Create two files: `index.html` and `app.js`. To create a file you can either left click on File > New File, use the shortcut `Ctrl` + `N`, or left click on the new file icon
-![Create new file in VS Code](https://user-images.githubusercontent.com/11257976/55922532-3ce87e80-5bc7-11e9-95c9-8a6f4bddd43d.png)
+![Create a new file in VS Code](https://user-images.githubusercontent.com/11257976/55922532-3ce87e80-5bc7-11e9-95c9-8a6f4bddd43d.png)
 * Create the basic HTML structure using Emmet by typing `!` and pressing the `Tab` key. Emmet is installed with VS Code by default and makes development much quicker with shortcuts. To learn more about Emmet visit their website at [https://emmet.io](https://emmet.io). Their cheatsheet can be found [here](https://docs.emmet.io/cheat-sheet/).
 * Within the `<body></body>` tags type something. For instance, if you type `h1` + `Tab` you will get the level 1 heading tags. Between those tags, you could type `Hello World`
 * Save your file by left clicking on File > Save or using the shortcut `ctrl` + `s`.
@@ -49,4 +49,5 @@ To install the extensions:
 * Remove the alert code that you wrote from the HTML file and save 
 * In your `app.js` file type `alert("Hello");` and save; you should now see the alert as you did before. 
 
+# Using Google Chrome Console
 
