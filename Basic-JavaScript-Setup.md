@@ -46,5 +46,7 @@ To install the extensions:
 ```html
 <script src="app.js"></script>
 ```
+* Remove the alert code that you wrote from the HTML file and save 
+* In your `app.js` file type `alert("Hello");` and save. You should see the alert as you did before. 
 
 
