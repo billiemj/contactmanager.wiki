@@ -42,3 +42,9 @@ To install the extensions:
 ```
 * Save the file and you will see in the browser window an alert. 
 ![JavaScript inline](https://user-images.githubusercontent.com/11257976/55923517-7f13bf00-5bcb-11e9-9d54-d8d7a3a4124b.png)
+* It is better to link to an external JavaScript file. To do that, before the `</body>` type
+```html
+<script src="app.js"></script>
+```
+
+
