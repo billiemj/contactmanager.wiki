@@ -33,4 +33,5 @@ To install the extensions:
 * Within the `<body></body>` tags type something. For instance, if you type `h1` + `Tab` you will get the level 1 heading tags. Between those tags, you could type `Hello World`
 * Save your file by left clicking on File > Save or using the shortcut `ctrl` + `s`.
 * Right-click within the file and select "Open with Live Server". This will open a browser window and display your HTML.
-https://user-images.githubusercontent.com/11257976/55923075-8fc33580-5bc9-11e9-9e98-f32c09c3357c.png  
+![Open with Live Server](https://user-images.githubusercontent.com/11257976/55923075-8fc33580-5bc9-11e9-9e98-f32c09c3357c.png)
+
