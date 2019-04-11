@@ -34,4 +34,9 @@ To install the extensions:
 * Save your file by left clicking on File > Save or using the shortcut `ctrl` + `s`.
 * Right-click within the file and select "Open with Live Server". This will open a browser window and display your HTML.
 ![Open with Live Server](https://user-images.githubusercontent.com/11257976/55923075-8fc33580-5bc9-11e9-9e98-f32c09c3357c.png)
-
+* You can insert JavaScript within the HTML file. For example below the `h1` tags you could type 
+```javascript
+<script>
+    alert(`Hello`);
+</script>
+```
