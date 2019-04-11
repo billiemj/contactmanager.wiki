@@ -15,5 +15,10 @@ To change configurations such as Auto Save, Font Size, terminal and more go to F
 ## Extensions
 To view the extensions click on the extension icon on the left-hand side or use the shortcut `Ctrl` + `Shift` + `X`. 
 
-Recommend extensions
+### Recommend extensions
 * Live Server - this extension allows us to open up a regular HTML file on our [localhost](https://www.geeksforgeeks.org/computer-network-what-is-local-host/) so that we don't have to open it up from the file system. 
+* Bracket Pair Colorizer - this extension makes bracket pairs a certain color making it easier when working with nested statements. 
+
+### Installing Extensions
+
+
