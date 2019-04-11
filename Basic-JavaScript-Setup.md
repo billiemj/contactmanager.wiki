@@ -54,4 +54,5 @@ To install the extensions:
 The Google Chrome Console is a great tool to test things and debug your code. If you don't already have Google Chrome download [here](https://www.google.com/chrome/?brand=CHBD&gclid=EAIaIQobChMInNjdxu_G4QIVg5-fCh1wTwSEEAAYASAAEgKJGPD_BwE&gclsrc=aw.ds). 
 
 To utilize the Google Chrome Console 
+* In the browser window right click and select "Inspect" or press the `F12` key.
 
