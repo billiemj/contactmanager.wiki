@@ -27,4 +27,5 @@ To install the extensions:
 # Playing Around with JavaScript in VS Code
 * Create a folder and name it whatever you like. 
 * Right-click on the file and select Open with Code
+* Create two files: `index.html` and `app.js`.
 
