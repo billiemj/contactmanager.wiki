@@ -49,5 +49,9 @@ To install the extensions:
 * Remove the alert code that you wrote from the HTML file and save 
 * In your `app.js` file type `alert("Hello");` and save; you should now see the alert as you did before. 
 
-# Using Google Chrome Console
+# Using the Google Chrome Console
+
+The Google Chrome Console is a great tool to test things and debug your code. If you don't already have Google Chrome download [here](https://www.google.com/chrome/?brand=CHBD&gclid=EAIaIQobChMInNjdxu_G4QIVg5-fCh1wTwSEEAAYASAAEgKJGPD_BwE&gclsrc=aw.ds). 
+
+To utilize the Google Chrome Console 
 
