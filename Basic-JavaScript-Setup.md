@@ -20,5 +20,7 @@ To view the extensions click on the extension icon on the left-hand side or use 
 * Bracket Pair Colorizer - this extension makes bracket pairs a certain color making it easier when working with nested statements. 
 
 ### Installing Extensions
-
+To install the extensions: 
+* Type the name of the extension in the field that says "Search Extensions in Marketplace".
+* Left click on install.
 
