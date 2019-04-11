@@ -25,4 +25,6 @@ To install the extensions:
 * Left click on install.
 
 # Playing Around with JavaScript in VS Code
+* Create a folder and name it whatever you like. 
+* Right-click on the file and select Open with Code
 
