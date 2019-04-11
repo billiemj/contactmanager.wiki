@@ -54,5 +54,7 @@ To install the extensions:
 The Google Chrome Console is a great tool to test things and debug your code. If you don't already have Google Chrome download [here](https://www.google.com/chrome/?brand=CHBD&gclid=EAIaIQobChMInNjdxu_G4QIVg5-fCh1wTwSEEAAYASAAEgKJGPD_BwE&gclsrc=aw.ds). 
 
 To utilize the Google Chrome Console 
-* In the browser window right click and select "Inspect" or press the `F12` key.
+* In the browser window right click and select "Inspect" or press the `F12` key and select the "Console" menu item.
+* Within the console you can type some JavaScript. For example, you can type `alert("I am awesome");` and an alert will display. 
+![Alert in console](https://user-images.githubusercontent.com/11257976/55924512-c603b380-5bcf-11e9-967f-683199cacd0c.png)
 
