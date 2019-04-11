@@ -24,3 +24,5 @@ To install the extensions:
 * Type the name of the extension in the field that says "Search Extensions in Marketplace".
 * Left click on install.
 
+# Playing Around with JavaScript in VS Code
+
