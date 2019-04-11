@@ -57,4 +57,11 @@ To utilize the Google Chrome Console
 * In the browser window right click and select "Inspect" or press the `F12` key and select the "Console" menu item.
 * Within the console you can type some JavaScript. For example, you can type `alert("I am awesome");` and an alert will display. 
 ![Alert in console](https://user-images.githubusercontent.com/11257976/55924512-c603b380-5bcf-11e9-967f-683199cacd0c.png)
-
+* Another way to use the console is alongside VS Code.
+![12 * 15](https://user-images.githubusercontent.com/11257976/55924695-84273d00-5bd0-11e9-81fa-2bde6054a5b8.png) For example say you want to see the result of 12 * 15. 
+* To do this, in your app.js file type the below and save.
+```javascript
+myVar = 12 * 15;
+console.log(myVar);
+```
+# Helpful Resources
