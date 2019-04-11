@@ -26,8 +26,11 @@ To install the extensions:
 
 # Playing Around with JavaScript in VS Code
 * Create a folder and name it whatever you like. 
-* Right-click on the file and select Open with Code
-* Create two files: `index.html` and `app.js`. To create a file you can either left click on File > New File, use the shortcut `Ctrl` + `N`, or left click on the new file icon.
+* Right-click on the file and select "Open with Code"
+* Create two files: `index.html` and `app.js`. To create a file you can either left click on File > New File, use the shortcut `Ctrl` + `N`, or left click on the new file icon
 ![Create new file in VS Code](https://user-images.githubusercontent.com/11257976/55922532-3ce87e80-5bc7-11e9-95c9-8a6f4bddd43d.png)
 * Create the basic HTML structure using Emmet by typing `!` and pressing the `Tab` key. Emmet is installed with VS Code by default and makes development much quicker with shortcuts. To learn more about Emmet visit their website at [https://emmet.io](https://emmet.io). Their cheatsheet can be found [here](https://docs.emmet.io/cheat-sheet/).
-* Within the `<body></body>` tags type something. For instance, if you type `h1` + `Tab` you will get the level 1 heading tags. Between those tags, you could type `Hello World`.
+* Within the `<body></body>` tags type something. For instance, if you type `h1` + `Tab` you will get the level 1 heading tags. Between those tags, you could type `Hello World`
+* Save your file by left clicking on File > Save or using the shortcut `ctrl` + `s`.
+* Right-click within the file and select "Open with Live Server". This will open a browser window and display your HTML.
+https://user-images.githubusercontent.com/11257976/55923075-8fc33580-5bc9-11e9-9e98-f32c09c3357c.png  
